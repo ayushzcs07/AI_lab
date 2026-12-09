@@ -1,0 +1,24 @@
+KNOWLEDGE BASE
+1. (U AND P) -> A
+2. (A AND O) -> G
+3. G -> T
+4. U
+5. P
+6. O
+
+Query: Transaction can be performed (T)
+
+Initial Clauses:
+frozenset({'~T'})
+frozenset({'~O', '~A', 'G'})
+frozenset({'U'})
+frozenset({'A', '~U', '~P'})
+frozenset({'~G', 'T'})
+frozenset({'O'})
+frozenset({'P'})
+
+Empty clause generated!
+
+SUCCESS: Query is proved using Resolution.
+A transaction can be performed.
+KB entails T.

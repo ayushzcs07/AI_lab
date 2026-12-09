@@ -1,0 +1,20 @@
+Enter status of Room A (0 = Clean, 1 = Dirty): Enter status of Room B (0 = Clean, 1 = Dirty): Enter status of Room C (0 = Clean, 1 = Dirty): Enter status of Room D (0 = Clean, 1 = Dirty): Enter starting location (A/B/C/D): 
+Initial Room Status: {'A': 1, 'B': 0, 'C': 1, 'D': 1}
+
+Vacuum is in Room A
+Room A is Dirty
+Suck action: Room A Cleaned
+
+Vacuum is in Room B
+Room B is already Clean
+
+Vacuum is in Room C
+Room C is Dirty
+Suck action: Room C Cleaned
+
+Vacuum is in Room D
+Room D is Dirty
+Suck action: Room D Cleaned
+
+Final Room Status: {'A': 0, 'B': 0, 'C': 0, 'D': 0}
+Goal Reached: All rooms are clean!

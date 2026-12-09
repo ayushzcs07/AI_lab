@@ -1,0 +1,41 @@
+Q2(a) - TRUTH TABLE
+------------------------------------------------------------------------------------------
+P	Q	NOT P	P AND Q	P OR Q	P -> Q	Q -> P	P <-> Q
+True	True	False	True	True	True	True	True
+True	False	False	False	True	False	True	False
+False	True	True	False	True	True	False	False
+False	False	True	False	False	True	True	True
+
+
+Q2(b) - RAIN AND ACCIDENTS
+--------------------------------------------------
+
+Checking all possible models:
+{'R': True, 'W': True, 'A': True} KB: True Query: True
+{'R': True, 'W': True, 'A': False} KB: False Query: False
+{'R': True, 'W': False, 'A': True} KB: False Query: True
+{'R': True, 'W': False, 'A': False} KB: False Query: False
+{'R': False, 'W': True, 'A': True} KB: False Query: True
+{'R': False, 'W': True, 'A': False} KB: False Query: False
+{'R': False, 'W': False, 'A': True} KB: False Query: True
+{'R': False, 'W': False, 'A': False} KB: False Query: False
+
+Conclusion: Accidents may occur.
+Knowledge Base entails A.
+
+
+Q2(c) - STUDENT GETS A DEGREE
+--------------------------------------------------
+
+Checking all possible models:
+{'S': True, 'P': True, 'D': True} KB: True Query: True
+{'S': True, 'P': True, 'D': False} KB: False Query: False
+{'S': True, 'P': False, 'D': True} KB: False Query: True
+{'S': True, 'P': False, 'D': False} KB: False Query: False
+{'S': False, 'P': True, 'D': True} KB: False Query: True
+{'S': False, 'P': True, 'D': False} KB: False Query: False
+{'S': False, 'P': False, 'D': True} KB: False Query: True
+{'S': False, 'P': False, 'D': False} KB: False Query: False
+
+Conclusion: Student gets a degree.
+Knowledge Base entails D.

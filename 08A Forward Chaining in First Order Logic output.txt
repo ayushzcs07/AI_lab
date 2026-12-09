@@ -1,0 +1,18 @@
+Initial Facts:
+Infection(Ravi)
+SoreThroat(Ravi)
+
+Forward Chaining Process:
+['Infection(Ravi)'] -> Fever(Ravi)
+['SoreThroat(Ravi)'] -> Cough(Ravi)
+['Fever(Ravi)', 'Cough(Ravi)'] -> Flu(Ravi)
+
+Final Knowledge Base:
+Infection(Ravi)
+SoreThroat(Ravi)
+Fever(Ravi)
+Cough(Ravi)
+Flu(Ravi)
+
+Query: Flu(Ravi)
+SUCCESS: Query is proved using Forward Chaining.

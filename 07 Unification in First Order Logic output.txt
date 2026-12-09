@@ -1,0 +1,65 @@
+
+========== FORWARD CHAINING ==========
+Initial Facts:
+infection(Ravi)
+sorethroat(Ravi)
+Derived: fever(Ravi)
+Derived: cough(Ravi)
+Derived: flu(Ravi)
+
+Final Knowledge Base:
+infection(Ravi)
+sorethroat(Ravi)
+fever(Ravi)
+cough(Ravi)
+flu(Ravi)
+
+Goal: flu(Ravi)
+Goal Proved: flu(Ravi)
+
+========== BACKWARD CHAINING ==========
+Trying to prove: flu(Ravi)
+Applying rule: ['cough', 'fever'] -> flu
+Trying to prove: cough(Ravi)
+Applying rule: ['sorethroat'] -> cough
+Trying to prove: sorethroat(Ravi)
+Fact found: sorethroat(Ravi)
+Proved: cough(Ravi)
+Trying to prove: fever(Ravi)
+Applying rule: ['infection'] -> fever
+Trying to prove: infection(Ravi)
+Fact found: infection(Ravi)
+Proved: fever(Ravi)
+Proved: flu(Ravi)
+
+Final Result:
+Goal Proved: flu(Ravi)
+
+========== UNIFICATION ==========
+
+Example 1
+Expression 1: ('Knows', '?x', '?y')
+Expression 2: ('Knows', 'Ram', 'Sita')
+Substitution: {'?x': 'Ram', '?y': 'Sita'}
+
+Example 2
+Expression 1: ('P', ('f', '?x'), '?y')
+Expression 2: ('P', ('f', 'Ram'), 'Sita')
+Substitution: {'?x': 'Ram', '?y': 'Sita'}
+
+Example 3
+Expression 1: ('P', '?x', '?x')
+Expression 2: ('P', 'Ram', '?y')
+Substitution: {'?x': 'Ram', '?y': 'Ram'}
+
+Example 4
+Expression 1: ('P', ('f', '?x'), ('g', '?y'))
+Expression 2: ('P', ('f', 'Ram'), ('g', 'Sita'))
+Substitution: {'?x': 'Ram', '?y': 'Sita'}
+
+Example 5
+Expression 1: ('P', '?x')
+Expression 2: ('P', ('f', '?x'))
+Not Unifiable
+
+========== PROGRAM FINISHED ==========
